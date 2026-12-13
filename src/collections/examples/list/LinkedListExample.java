@@ -6,14 +6,12 @@ import java.util.List;
 
 public class LinkedListExample {
     public static void main(String[] args) {
-
         // declaring list
         List<Integer> list1 = new LinkedList<>(); // [12,-34,0,null,12,10,-33-23,34]
 
         // to store multiple kind of data in single list
         List<?> list2 = new LinkedList<>(); // [12,-13,0,null,"Hello",'h',false,5.67f,6.723]
         List<Object> list3 = new LinkedList<>(); // [12,-13,0,null,"Hello",'h',false,5.67f,6.723]
-
 
         // adding data
         list1.add(45);
@@ -33,7 +31,7 @@ public class LinkedListExample {
         // remove data
         list1.remove(5);
         System.out.println("list1 after removing 5th index : "+list1);
-
+//add lines
         //size
         System.out.println("list1 length/size is : "+list1.size());
 
